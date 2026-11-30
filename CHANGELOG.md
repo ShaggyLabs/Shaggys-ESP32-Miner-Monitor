@@ -13,6 +13,7 @@ Developed by Shaggy & Missy | ShaggyLabs © 2026
 - Created a local configuration using the supplied secrets template.
 - Validated using Python 3.13 and ESPHome 2026.8.2.
 - ESPHome configuration validation: PASSED.
+- Compilation and hardware testing: Pending.
 - Release candidate compilation: Not yet tested.
 - Release candidate hardware testing: Not yet tested.
 - Extended stability testing: Pending.
