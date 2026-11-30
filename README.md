@@ -126,11 +126,20 @@ live Thor2 and Nexus L1 miner telemetry.
 
 ## Current Status
 
-The v0.9.5 development firmware is operational on the original development hardware.
+**v1.0.0-rc1 — First Public Release Candidate**
 
-The preceding v0.9.4 TEST5 build passed 42 functional tests. The subsequent Dashboard wake-up improvement was also tested successfully.
+- ✅ v0.9.5 development firmware operational on physical hardware.
+- ✅ v0.9.4 TEST5 passed 42 functional tests.
+- ✅ Touch and sound-activated dashboard wake tested.
+- ✅ Release candidate downloaded directly from GitHub.
+- ✅ ESPHome configuration validation passed.
+- ⏳ Release candidate compilation pending.
+- ⏳ Release candidate hardware testing pending.
+- ⏳ Extended stability testing pending.
 
-Extended formal stability testing has not been completed.
+This is a pre-release intended for community testing and feedback. Back up your original firmware before installation.
+
+Development hardware: Hosyond ES3C35P ESP32-S3 touchscreen running ESPHome 2026.8.2.
 
 ## Known Limitations
 
