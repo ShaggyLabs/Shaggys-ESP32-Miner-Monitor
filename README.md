@@ -108,6 +108,25 @@ Additional miner support may be considered in future releases.
 
 ## Installation
 
+Complete installation and troubleshooting documentation is available:
+
+- [Installation Guide](INSTALLATION.md)
+- [Troubleshooting Guide](TROUBLESHOOTING.md)
+- [Example Configuration](secrets.example.yaml)
+- [Changelog](CHANGELOG.md)
+
+Development and hardware testing were performed using Windows 11, Python 3.13 and ESPHome 2026.8.2.
+
+Always back up your original factory firmware before installation.
+
+## Project Showcase
+
+![Shaggy's ESP32 Miner Monitor Dashboard](dashboard.png)
+
+*AI-enhanced product image representing our working v0.9.5 development firmware with Thor2 and Nexus L1 miner telemetry. The displayed IP address is a documentation-only example.*
+
+
+
 The complete installation and troubleshooting guides are being prepared for the v1.0.0 community release.
 
 Development and hardware testing were performed using Windows 11, Python 3.13 and ESPHome 2026.8.2.
