@@ -114,7 +114,15 @@ Development and hardware testing were performed using Windows 11, Python 3.13 an
 
 ## Screenshots
 
-Project screenshots will be added before the public release.
+
+## Project Showcase
+
+![Shaggy's ESP32 Miner Monitor Dashboard](dashboard.png)
+
+*Our working v0.9.5 development firmware displaying
+live Thor2 and Nexus L1 miner telemetry.
+
+
 
 ## Current Status
 
