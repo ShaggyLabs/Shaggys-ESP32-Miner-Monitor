@@ -7,6 +7,19 @@ are documented in this file.
 Developed by Shaggy & Missy | ShaggyLabs © 2026
 
 ## v1.0.0-rc1 — Public Release Candidate
+### Release Candidate Validation — November 30, 2026
+
+- Successfully downloaded and extracted the GitHub repository.
+- Created a local configuration using the supplied secrets template.
+- Validated using Python 3.13 and ESPHome 2026.8.2.
+- ESPHome configuration validation: PASSED.
+- Release candidate compilation: Not yet tested.
+- Release candidate hardware testing: Not yet tested.
+- Extended stability testing: Pending.
+
+The operational v0.9.5 development firmware remains unchanged.
+
+**Release status:** Pre-release for community testing and feedback.
 
 ### Added
 - GitHub project repository.
